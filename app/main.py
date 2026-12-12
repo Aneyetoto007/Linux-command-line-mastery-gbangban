@@ -12,3 +12,6 @@ def health() -> dict[str, str]:
 def home() -> dict[str, str]:
     return {"message": "Hello from my DevOps project"}
 
+@app.get("/version")
+def version() -> dict[str, str]:
+    return {"version": "0.1.0"}
